@@ -1,116 +1,64 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hey%2C+I'm+Kailas+%F0%9F%91%8B;" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
+    <img src="assets/banner.webp" width="100%" alt="KAILAS S S in 3D chrome letters on a dark reflective floor">
+  </picture>
 </p>
 
-Backend developer who gets unreasonably excited about systems that scale. I'm a 3rd-year CS (AI & ML) student, but I spend most of my time outside the classroom — building real infrastructure, breaking things, and figuring out why.
+<p align="center">
+  <img src="assets/typing.svg" width="664" alt="Hi, I'm Kailas, a final-year AI and ML student. I build backends that don't fall over, train models and ship them as real apps. Open to internships and remote roles.">
+</p>
 
-I work at the intersection of **distributed systems** and **machine learning**. Not the tutorial kind — the kind where Kafka drops a message and something actually has to happen downstream.
+<p align="center">
+  <a href="mailto:kailasss100@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email me"></a>
+  <a href="https://www.linkedin.com/in/kailas-s-s-a9aa3a378"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+</p>
 
-🟢 Currently open to **remote backend roles** and **freelance projects** — if you have something interesting to build, I want to hear about it.
+## 👋 About me
 
----
+- 🎓 Final-year B.Tech in Computer Science (AI & ML) at Sree Chitra Thirunal College of Engineering, Trivandrum
+- 🔬 Was an AI/ML research intern at the University of Kerala, August to December 2026
+- 🔭 Now building my final-year team project: turning phone videos of a room into a 3D scene
+- 🤝 Open to internships, remote backend and ML roles, and freelance work
+- 📫 Reach me at [kailasss100@gmail.com](mailto:kailasss100@gmail.com)
 
-## 💫 About Me
+## 🛠️ Tech stack
 
-🔭 **Currently Working On**  
-Event-Driven Public Complaint Management System — citizen complaints ingested via Kafka, classified by an ML model, routed to the right department in near real-time.
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/skills-phone.svg">
+    <img src="assets/skills.svg" width="820" alt="Python, FastAPI, Kafka, PostgreSQL, Docker, Flask, PyTorch, scikit-learn, LangGraph, OpenCV, React, TypeScript, MongoDB, ESP32, Java, C, Linux, Git">
+  </picture>
+</p>
 
-👯 **Looking to Collaborate On**  
-Backend systems, distributed architectures, applied ML projects
+## 🚀 Projects
 
-🌱 **Currently Learning**  
-Kafka internals, FastAPI advanced patterns, System Design, ML Optimization
+Click a card to see the code.
 
-💬 **Ask Me About**  
-Python, FastAPI, Kafka, REST APIs, ML pipelines
+<p align="center">
+  <a href="https://github.com/Kailasss2k05/Event-driven-complaint-system"><img src="assets/project-complaint.svg" width="400" alt="Complaint System. People report city problems. AI sorts each one and sends it to the right department, with live updates until it is fixed. Team project."></a>
+  <a href="https://github.com/Kailasss2k05/EarthMind-AI"><img src="assets/project-earth.svg" width="400" alt="EarthMind AI. Ask a question about sustainability. A group of AI agents researches it and writes you a report. Team project."></a>
+  <a href="https://github.com/Kailasss2k05/ghost_operator_browser_agent"><img src="assets/project-ghost.svg" width="400" alt="Ghost Operator. Text it on WhatsApp and it runs the errand in a real browser. Hackathon team project."></a>
+  <a href="https://github.com/Kailasss2k05/slack-bot"><img src="assets/project-flow.svg" width="400" alt="Workflow Automator. Tell the Slack bot who needs to do what. It saves the task with an owner and a deadline."></a>
+  <a href="https://github.com/Kailasss2k05/News-aggregator"><img src="assets/project-news.svg" width="400" alt="News Aggregator. One endless news feed with short AI summaries and a spoken brief."></a>
+  <a href="https://github.com/Kailasss2k05/DiagnosticAI-LLM"><img src="assets/project-diag.svg" width="400" alt="DiagnosticPilot. Describe an electrical fault and it suggests the cause and the next step."></a>
+</p>
 
----
-## 🚀 What I've Built
+## 📊 GitHub stats
 
-| Project | Description |
-|--------|-------------|
-| [Event-Driven Complaint System](https://github.com/Kailasss2k05/Event-driven-complaint-system) | Citizen complaints ingested via Kafka, classified by ML, routed to departments in near real-time |
-| [Slack Bot](https://github.com/Kailasss2k05/slack-bot) | A custom Slack bot built for automation and workflow integration |
-| [Ghost Operator Browser Agent](https://github.com/Kailasss2k05/ghost_operator_browser_agent) | Autonomous browser agent for web task automation |
-| [FlowCore Workflow Automation](https://github.com/Kailasss2k05/flow_core_workflow_automation_system) | A modular workflow automation engine |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kailasss2k05/Kailasss2k05/output/stats.svg" width="820" alt="My contributions, active days, longest streak and top languages">
+</p>
 
-## 💡 A Few Things I've Learned the Hard Way
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kailasss2k05/Kailasss2k05/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Kailasss2k05/Kailasss2k05/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating my contribution graph">
+  </picture>
+</p>
+
+## 💡 Things I've learned the hard way
 
 - Kafka is not a queue. Treating it like one will humble you.
 - A model that works in a notebook is not a deployed model.
 - System design is mostly about what you *don't* build.
-
----
-
-## 🛠 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-000?style=flat-square&logo=apachekafka)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
-![PostgreSQL](https://img.shields.io/badge/Postgres-316192?style=flat-square&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-## 🔧 Languages & Tools
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36"/>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kailasss2k05&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="50%"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Kailasss2k05&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="55%"/>
-</p>
-
----
-
-## 🐍 Contribution Graph
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kailasss2k05/Kailasss2k05/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kailasss2k05/Kailasss2k05/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Kailasss2k05/Kailasss2k05/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</p>
-
----
-
-## 🌐 Socials & Contact
-
-I'm looking for remote backend/ML engineering roles (internship or contract) and freelance projects — APIs, data pipelines, backend systems.
-
-<p align="left">
-  <a href="mailto:kailasss100@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/kailas-s-s-a9aa3a378">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Kailasss2k05">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-  </a>
-</p>

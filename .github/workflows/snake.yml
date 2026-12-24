@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Generate snake and stats
 
 on:
   schedule:
@@ -12,6 +12,14 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
+      # stats first: the snake action creates dist as root, and this step could not write there afterwards
+      - name: Draw stats card
+        run: python3 .github/scripts/stats.py dist/stats.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - uses: Platane/snk@v3
         with:
           github_user_name: Kailasss2k05
